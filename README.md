@@ -74,3 +74,7 @@ python src/main.py
 ```
 
 The script will print the paths of the deleted files (or the duplicates if `DRY_RUN` is `True`) and also save a `dups` file with the duplicate pairs.
+
+## License
+
+This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
